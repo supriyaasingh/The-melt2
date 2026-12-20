@@ -1,0 +1,22 @@
+.tape {
+  position: relative; z-index: 5; width: 110%; margin-left: -5%;
+  transform: rotate(var(--tilt));
+  padding: .9rem 0; overflow: hidden;
+  background: var(--tape); color: var(--cocoa-950);
+  box-shadow: 0 20px 50px -20px rgba(0,0,0,.6);
+}
+.tape--tape { background: repeating-linear-gradient(-45deg, var(--tape) 0 22px, #f2b81f 22px 24px); }
+.tape--caramel { background: var(--caramel); }
+.tape--cream { background: var(--cream); }
+.tape--ruby { background: var(--ruby); }
+.tape__track { display: flex; width: max-content; animation: tape var(--speed) linear infinite; }
+.tape__track.is-rev { animation-direction: reverse; }
+.tape__group { display: flex; }
+.tape__item {
+  display: inline-flex; align-items: center; gap: 1.4rem; padding-right: 1.4rem; white-space: nowrap;
+  font-family: var(--f-display); font-weight: 800; font-stretch: 75%; text-transform: uppercase; letter-spacing: -0.01em;
+  font-size: clamp(1.2rem, 2.4vw, 2.1rem); line-height: 1;
+}
+.tape__star { width: .8em; height: .8em; }
+@keyframes tape { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .tape__track { animation: none; } }

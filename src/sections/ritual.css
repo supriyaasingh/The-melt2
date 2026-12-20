@@ -1,0 +1,27 @@
+.ritual { position: relative; background: var(--paper); color: var(--cocoa-900); padding: clamp(5rem, 12vh, 9rem) var(--gutter) clamp(4rem, 10vh, 8rem); overflow: hidden; }
+.ritual__milk { position: absolute; left: 0; right: 0; bottom: 0; height: 100%; background: linear-gradient(to top, #f0dcc0, transparent 60%); transform-origin: bottom; pointer-events: none; }
+.ritual__head { position: relative; display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 2rem; margin-bottom: clamp(2rem, 6vh, 5rem); }
+.ritual__head .chapter { grid-column: 1 / -1; color: var(--caramel-deep); }
+.ritual__h { font-weight: 700; font-size: clamp(2rem, 4vw, 3.8rem); letter-spacing: -0.035em; line-height: 1; max-width: 14ch; }
+.ritual__h .serif { color: var(--caramel-deep); }
+.ritual__hand { font-size: clamp(1.4rem, 2.2vw, 2rem); line-height: 1.1; color: var(--ganache); transform: rotate(-4deg); text-align: right; }
+.ritual__list { position: relative; }
+.ritual__step { --w: 100; --wg: 800; display: grid; grid-template-columns: 4rem 1fr minmax(0, 22rem); align-items: center; gap: 2vw; padding: .4rem 0; border-top: 1px solid var(--line-light); }
+.ritual__step:last-child { border-bottom: 1px solid var(--line-light); }
+.ritual__n { color: var(--caramel-deep); }
+.ritual__word {
+  font-family: var(--f-display); font-size: clamp(4rem, 15vw, 15rem); line-height: .86; text-transform: uppercase; letter-spacing: -0.045em;
+  font-stretch: calc(var(--w) * 1%); font-weight: var(--wg); font-variation-settings: 'wdth' var(--w), 'wght' var(--wg);
+  will-change: transform;
+}
+.ritual__step.is-r .ritual__word { text-align: right; }
+.ritual__step:nth-child(3) .ritual__word { color: var(--caramel-deep); }
+.ritual__d { font-size: 1rem; color: rgba(26,13,7,.7); }
+@media (max-width: 760px) {
+  .ritual__head { grid-template-columns: 1fr; }
+  .ritual__hand { text-align: left; }
+  .ritual__step { grid-template-columns: 2.4rem 1fr; padding: .8rem 0; }
+  .ritual__d { grid-column: 2; font-size: .92rem; }
+  .ritual__word { font-size: 21vw; }
+  .ritual__step.is-r .ritual__word { text-align: left; }
+}

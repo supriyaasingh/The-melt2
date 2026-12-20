@@ -1,0 +1,6 @@
+.loader { position: fixed; inset: 0; z-index: 2000; background: var(--cocoa-950); display: grid; place-items: center; }
+.loader__word { position: relative; font-size: clamp(6rem, 26vw, 24rem); line-height: .8; }
+.loader__outline { color: transparent; -webkit-text-stroke: 1.5px rgba(245,233,215,.25); }
+.loader__fill { position: absolute; inset: 0; color: var(--caramel); clip-path: inset(calc(100% - var(--p)) 0 0 0); }
+.loader__pct { position: absolute; right: var(--gutter); bottom: 2rem; font-size: 1rem; color: var(--cream); }
+.loader__msg { position: absolute; left: var(--gutter); bottom: 2rem; color: rgba(245,233,215,.6); }

@@ -1,0 +1,18 @@
+.foot { position: relative; background: var(--cocoa-950); padding: clamp(4rem, 10vh, 6rem) var(--gutter) 1.5rem; overflow: hidden; border-top: 1px solid var(--line-dark); }
+.foot__cols { display: grid; grid-template-columns: repeat(3, 1fr) 1.2fr; gap: 2rem; }
+.foot__k { color: var(--caramel); margin-bottom: 1rem; }
+.foot li { margin-bottom: .55rem; }
+.foot li a, .foot li button { color: rgba(245,233,215,.8); transition: color .3s; text-align: left; }
+.foot li a:hover, .foot li button:hover { color: var(--cream); }
+.foot__tag { font-size: 2.2rem; line-height: 1; color: var(--tape); transform: rotate(-5deg); justify-self: end; align-self: start; }
+.foot__mark { margin: 2rem calc(var(--gutter) * -1) 0; }
+.foot__mark svg { width: 100%; height: auto; overflow: visible; }
+.foot__svgtext { font-family: var(--f-display); font-weight: 800; font-stretch: 75%; font-size: 200px; letter-spacing: -8px; }
+.foot__drop { animation: footdrip 3.6s var(--ease-melt) infinite; transform-box: fill-box; transform-origin: top; }
+@keyframes footdrip { 0% { transform: translateY(-20px) scaleY(.6); } 60% { transform: translateY(70px) scaleY(1.5); } 100% { transform: translateY(160px) scaleY(.4); opacity: 0; } }
+.foot__base { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding-top: 1.2rem; border-top: 1px solid var(--line-dark); color: rgba(245,233,215,.5); }
+.foot__base a:hover { color: var(--cream); }
+@media (max-width: 760px) {
+  .foot__cols { grid-template-columns: 1fr 1fr; }
+  .foot__tag { grid-column: 1 / -1; justify-self: start; }
+}
